@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "HelloWorld_Rutland_Xander/1.0.0": {
+        "runtime": {
+          "HelloWorld_Rutland_Xander.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "HelloWorld_Rutland_Xander/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
